@@ -1,0 +1,9 @@
+{
+  "device_ip": "REPLACE_WITH_IP",
+  "device_user": "REPLACE_WITH_USER",
+  "ssh_key_path": "~/.ssh/id_rsa",
+  "log_paths": [
+    "/var/log/syslog",
+    "/var/log/messages"
+  ]
+}

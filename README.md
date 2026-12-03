@@ -104,4 +104,16 @@ Each **Memo** is a text file saved as `memos/memo_YYYYMMDD_HHMMSS.txt`. It consi
 - **SSH Permission Denied**: Ensure your public key is in the device's `~/.ssh/authorized_keys`.
 - **Logs not found**: Check `config.json` and ensure the `log_paths` match the actual paths on your device's OS distribution.
 - **Monitor not triggering**: Ensure the user defined in `config.json` has permission to read `/var/log/syslog`.
-# debug-zero-memo
+
+---
+
+## ⚠️ Disclaimer
+
+This software is provided for debugging, educational, and diagnostic purposes only. Use it only on devices and networks you own or have explicit authorization to access. Captured system memos (`dmesg`, `syslog`, memory/interrupts) may contain sensitive system or environment information—handle and store generated files responsibly. The author is not responsible for any data loss, device instability, or misuse resulting from the use of this toolkit.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
